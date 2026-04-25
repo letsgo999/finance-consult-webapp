@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface-bg text-slate-900 antialiased;
+    font-feature-settings: 'kern';
+  }
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl2 bg-brand-600 px-6 py-3 text-white font-semibold shadow-card transition hover:bg-brand-700 active:bg-brand-800 focus:outline-none focus:ring-2 focus:ring-brand-400 disabled:bg-slate-300 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl2 bg-white px-6 py-3 text-slate-700 font-medium border border-slate-200 transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-brand-200;
+  }
+  .card {
+    @apply rounded-xl2 bg-surface-card shadow-card border border-slate-100;
+  }
+}

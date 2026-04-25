@@ -1,0 +1,477 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-04-24T15:28:32.520Z",
+  "activeFeatures": [
+    "claude_wepapp",
+    "scoring",
+    "products",
+    "ai",
+    "store",
+    "survey",
+    "result",
+    "cards",
+    "consult"
+  ],
+  "primaryFeature": "claude_wepapp",
+  "features": {
+    "claude_wepapp": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-24T15:07:51.727Z",
+        "lastUpdated": "2026-04-24T15:27:58.133Z"
+      },
+      "lastFile": "C:\\Users\\letsg\\claude_wepapp\\next.config.js"
+    },
+    "scoring": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-24T15:09:26.528Z",
+        "lastUpdated": "2026-04-24T15:18:02.857Z"
+      },
+      "lastFile": "C:\\Users\\letsg\\claude_wepapp\\src\\features\\scoring\\questions.ts"
+    },
+    "products": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-24T15:10:17.249Z",
+        "lastUpdated": "2026-04-24T15:19:22.325Z"
+      },
+      "lastFile": "C:\\Users\\letsg\\claude_wepapp\\src\\app\\api\\products\\route.ts"
+    },
+    "ai": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-24T15:10:57.003Z",
+        "lastUpdated": "2026-04-24T15:10:57.004Z"
+      },
+      "lastFile": "C:\\Users\\letsg\\claude_wepapp\\src\\features\\ai\\prompt.ts"
+    },
+    "store": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-24T15:11:54.687Z",
+        "lastUpdated": "2026-04-24T15:18:26.448Z"
+      },
+      "lastFile": "C:\\Users\\letsg\\claude_wepapp\\src\\store\\surveyStore.ts"
+    },
+    "survey": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-24T15:13:31.407Z",
+        "lastUpdated": "2026-04-24T15:18:45.901Z"
+      },
+      "lastFile": "C:\\Users\\letsg\\claude_wepapp\\src\\app\\api\\survey\\route.ts"
+    },
+    "result": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-24T15:14:23.855Z",
+        "lastUpdated": "2026-04-24T15:15:06.835Z"
+      },
+      "lastFile": "C:\\Users\\letsg\\claude_wepapp\\src\\app\\result\\page.tsx"
+    },
+    "cards": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-24T15:14:39.909Z",
+        "lastUpdated": "2026-04-24T15:14:48.964Z"
+      },
+      "lastFile": "C:\\Users\\letsg\\claude_wepapp\\src\\components\\cards\\CategoryTabs.tsx"
+    },
+    "consult": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-24T15:15:24.696Z",
+        "lastUpdated": "2026-04-24T15:28:32.520Z"
+      },
+      "lastFile": "C:\\Users\\letsg\\claude_wepapp\\src\\app\\api\\consult\\route.ts"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-04-24T14:51:09.853Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-04-24T15:28:32.520Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-04-24T15:07:51.727Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:08:01.376Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:08:12.796Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:08:56.900Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:09:08.193Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:09:16.635Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:09:26.528Z",
+      "feature": "scoring",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:09:41.602Z",
+      "feature": "scoring",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:10:17.249Z",
+      "feature": "products",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:10:32.254Z",
+      "feature": "products",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:10:57.004Z",
+      "feature": "ai",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:11:04.868Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:11:18.121Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:11:29.369Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:11:39.865Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:11:54.687Z",
+      "feature": "store",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:12:13.892Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:12:24.409Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:12:34.179Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:12:46.657Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:13:10.236Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:13:31.407Z",
+      "feature": "survey",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:13:44.432Z",
+      "feature": "survey",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:14:11.546Z",
+      "feature": "survey",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:14:23.855Z",
+      "feature": "result",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:14:39.910Z",
+      "feature": "cards",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:14:48.964Z",
+      "feature": "cards",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:15:06.835Z",
+      "feature": "result",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:15:24.696Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:15:36.060Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:15:46.795Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:16:10.633Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:16:26.579Z",
+      "feature": "survey",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:16:48.522Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:17:38.014Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:18:02.857Z",
+      "feature": "scoring",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:18:11.866Z",
+      "feature": "store",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:18:19.724Z",
+      "feature": "store",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:18:26.448Z",
+      "feature": "store",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:18:33.556Z",
+      "feature": "survey",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:18:39.119Z",
+      "feature": "survey",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:18:45.901Z",
+      "feature": "survey",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:18:57.699Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:19:04.067Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:19:22.325Z",
+      "feature": "products",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:19:29.266Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:19:35.386Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:19:42.528Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:27:31.579Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:27:36.927Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:27:43.506Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:27:58.134Z",
+      "feature": "claude_wepapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:28:15.003Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:28:23.672Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-24T15:28:32.520Z",
+      "feature": "consult",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}
