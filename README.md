@@ -13,6 +13,16 @@
 
 ## 🚀 빠른 시작
 
+### 0. 다른 PC에서 이어서 개발하는 경우
+
+```bash
+# 레포 클론
+git clone https://github.com/letsgo999/finance-consult-webapp.git
+cd finance-consult-webapp
+```
+
+> 사전 요구사항: Node.js 20+, npm 10+, git. Windows는 WSL2 / Git Bash 권장.
+
 ### 1. 의존성 설치
 
 ```bash
